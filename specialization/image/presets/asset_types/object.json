@@ -1,0 +1,10 @@
+{
+  "id": "object",
+  "name": "Object",
+  "description": "An isolated object, prop, weapon, tool or item that is not specifically an interface icon.",
+  "positive_rules": [],
+  "negative_rules": [],
+  "common_elements": [],
+  "color": null,
+  "detail": null
+}

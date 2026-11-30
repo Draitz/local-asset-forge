@@ -1,0 +1,10 @@
+{
+  "id": "illustration",
+  "name": "Illustration",
+  "description": "A finished illustrative artwork, key art, poster-like image, story illustration or similar 2D artwork.",
+  "positive_rules": [],
+  "negative_rules": [],
+  "common_elements": [],
+  "color": null,
+  "detail": null
+}

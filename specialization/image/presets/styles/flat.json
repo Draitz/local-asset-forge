@@ -1,0 +1,10 @@
+{
+  "id": "flat",
+  "name": "Flat",
+  "description": "Flat-design visual language with simplified shapes, clean areas of color and limited depth.",
+  "positive_rules": [],
+  "negative_rules": [],
+  "common_elements": [],
+  "color": null,
+  "detail": null
+}

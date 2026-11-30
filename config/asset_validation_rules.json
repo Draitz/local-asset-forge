@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "defaults": {
+    "foreground": {"mode": "alpha", "threshold": 8},
+    "geometry": {"center_review": 0.01, "center_fail": 0.04, "extent_review": 0.02, "extent_fail": 0.06},
+    "silhouette": {"review_iou": 0.98, "fail_iou": 0.90},
+    "boundary_seam": {"jump_threshold": 48, "review_fraction": 0.10},
+    "preference_appearance_minimum_iou": 0.5,
+    "semantic_min_confidence": 0.85,
+    "lock_bindings": {},
+    "variable_bindings": {},
+    "semantic_lock_bindings": {},
+    "semantic_variable_bindings": {},
+    "semantic_preference_bindings": {}
+  },
+  "asset_types": {
+    "af_fantasy_potion_bottle_type_a": {
+      "asset_type_snapshot_sha256": "1d1d562545ddcb812cb492857e5f2ec912d9f4e8a5e76923825bcb0b09da2dff",
+      "foreground": {"mode": "background", "rgb": [255, 255, 255], "distance": 24},
+      "lock_bindings": {"bottle_body": "silhouette", "outer_contour": "silhouette", "composition": "geometry"},
+      "semantic_lock_bindings": {
+        "bottle_body": {"validator": "semantic_shape_lock", "expected": "pear-shaped bottle body", "hard_semantic_lock": true},
+        "neck": {"validator": "semantic_shape_lock", "expected": "slender neck", "hard_semantic_lock": true},
+        "neck_rings": {"id": "neck_ring_count", "validator": "semantic_count_lock", "expected": 2, "hard_semantic_lock": true},
+        "stopper": {"validator": "semantic_shape_lock", "expected": "spherical stopper", "hard_semantic_lock": true},
+        "base": {"validator": "semantic_shape_lock", "expected": "stepped base", "hard_semantic_lock": true},
+        "perspective": {"validator": "semantic_perspective_lock", "expected": "same perspective as reference", "hard_semantic_lock": true},
+        "glass": {"validator": "semantic_material_color_lock", "expected": {"material": "glass", "color": "cyan", "transparent": true}, "hard_semantic_lock": true},
+        "style": {"validator": "semantic_style_lock", "expected": "game-icon style", "hard_semantic_lock": true},
+        "object_count": {"validator": "semantic_count_lock", "expected": 1, "hard_semantic_lock": true},
+        "liquid_fill_boundary": {
+          "validator": "semantic_target_lock",
+          "expected": "liquid remains inside the lower bottle body with the same coarse fill region as reference; exact boundary is not a semantic judgment",
+          "supplemental_to": ["geometry", "protected_pixel_lock"]
+        }
+      },
+      "semantic_variable_bindings": {
+        "potion_function": {"validator": "semantic_variable"},
+        "potion_variant": {"validator": "semantic_variable"}
+      },
+      "variable_bindings": {
+        "liquid_color": {
+          "validator": "masked_hsv_color", "target": "liquid",
+          "min_saturation": 0.25, "min_value": 0.12,
+          "pass_fraction": 0.60, "fail_fraction": 0.20,
+          "values": {
+            "red": {"hue_degrees": [340, 20]},
+            "deep red": {"hue_degrees": [340, 20]},
+            "green": {"hue_degrees": [90, 170]},
+            "violet": {"hue_degrees": [250, 310]}
+          }
+        }
+      }
+    }
+  }
+}

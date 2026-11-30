@@ -1,0 +1,10 @@
+{
+  "id": "ui_icon",
+  "name": "UI Icon",
+  "description": "A user-interface symbol, button icon, HUD symbol or modular interface element.",
+  "positive_rules": [],
+  "negative_rules": [],
+  "common_elements": [],
+  "color": null,
+  "detail": null
+}

@@ -1,0 +1,10 @@
+{
+  "id": "inventory_icon",
+  "name": "Inventory Icon",
+  "description": "A game inventory, item, loot, equipment, consumable or crafting icon intended for an inventory or item slot.",
+  "positive_rules": [],
+  "negative_rules": [],
+  "common_elements": [],
+  "color": null,
+  "detail": null
+}

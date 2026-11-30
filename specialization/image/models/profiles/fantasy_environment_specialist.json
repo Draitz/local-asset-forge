@@ -1,0 +1,34 @@
+﻿{
+  "id": "fantasy_environment_specialist",
+  "name": "Fantasy Environment Specialist",
+  "family": "sdxl",
+  "candidate_model": "dreamshaper_xl_lightning",
+  "category": "specialist",
+  "runtime": "comfyui",
+  "workflow_file": null,
+  "executor": null,
+  "local": true,
+
+  "license": {
+    "status": "candidate_license_verified",
+    "commercial_use_allowed": false,
+    "notes": "OpenRAIL++ candidate. Commercial conditions will be recorded before production activation."
+  },
+
+  "supports": {
+    "tasks": [
+      "environment"
+    ],
+    "themes": [
+      "fantasy"
+    ],
+    "styles": [
+      "stylized",
+      null
+    ]
+  },
+
+  "prompt_profile": "fantasy_environment_v1",
+  "priority": 5,
+  "enabled": false
+}

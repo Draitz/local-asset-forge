@@ -1,0 +1,22 @@
+﻿{
+  "version": "1.0",
+  "default_model": "zimage_generalist",
+  "rules": [
+    {
+      "name": "exact_match_first",
+      "description": "Prefer models that explicitly support the classified task, theme and style."
+    },
+    {
+      "name": "theme_task_match",
+      "description": "If no exact style match exists, prefer a model matching task and theme."
+    },
+    {
+      "name": "task_only_match",
+      "description": "If no theme match exists, prefer a model matching the task."
+    },
+    {
+      "name": "fallback_default",
+      "description": "If nothing else matches, use the default model."
+    }
+  ]
+}

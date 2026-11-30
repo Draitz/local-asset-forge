@@ -1,0 +1,28 @@
+﻿{
+  "id": "stylized",
+  "type": "style",
+  "version": "1.0",
+  "name": "Stylized",
+  "description": "Deliberately simplified and designed visual language.",
+  "positive_rules": [
+    "Use clear shapes and readable silhouettes.",
+    "Simplify minor details while emphasizing important forms.",
+    "Use controlled proportions and intentional exaggeration.",
+    "Maintain a cohesive palette.",
+    "Favor visual clarity over photographic complexity."
+  ],
+  "color": {
+    "saturation": "controlled",
+    "contrast": "medium to strong",
+    "palette": "cohesive"
+  },
+  "detail": {
+    "micro_detail": "reduced",
+    "shape_readability": "high"
+  },
+  "negative_rules": [
+    "Avoid accidental photorealism.",
+    "Avoid excessive micro-detail.",
+    "Avoid inconsistent rendering styles within one image."
+  ]
+}

@@ -1,0 +1,77 @@
+﻿{
+  "model": null,
+  "benchmark": "fantasy_environment_v1",
+  "date": null,
+
+  "technical": {
+    "model_file": null,
+    "workflow": null,
+    "resolution": null,
+    "steps": null,
+    "cfg": null,
+    "sampler": null,
+    "scheduler": null,
+    "average_generation_time_seconds": null,
+    "peak_vram_gb": null
+  },
+
+  "results": {
+    "FE01": {
+      "prompt_fidelity": null,
+      "environment_consistency": null,
+      "lighting": null,
+      "fantasy_quality": null,
+      "composition": null,
+      "technical_quality": null,
+      "notes": ""
+    },
+
+    "FE02": {
+      "prompt_fidelity": null,
+      "environment_consistency": null,
+      "lighting": null,
+      "fantasy_quality": null,
+      "composition": null,
+      "technical_quality": null,
+      "notes": ""
+    },
+
+    "FE03": {
+      "prompt_fidelity": null,
+      "environment_consistency": null,
+      "lighting": null,
+      "fantasy_quality": null,
+      "composition": null,
+      "technical_quality": null,
+      "notes": ""
+    },
+
+    "FE04": {
+      "prompt_fidelity": null,
+      "environment_consistency": null,
+      "lighting": null,
+      "fantasy_quality": null,
+      "composition": null,
+      "technical_quality": null,
+      "notes": ""
+    },
+
+    "FE05": {
+      "prompt_fidelity": null,
+      "environment_consistency": null,
+      "lighting": null,
+      "fantasy_quality": null,
+      "composition": null,
+      "technical_quality": null,
+      "notes": ""
+    }
+  },
+
+  "summary": {
+    "strengths": [],
+    "weaknesses": [],
+    "keep_model": null,
+    "production_role": null,
+    "notes": ""
+  }
+}

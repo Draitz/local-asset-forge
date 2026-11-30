@@ -1,0 +1,10 @@
+{
+  "id": "texture",
+  "name": "Texture",
+  "description": "A surface, material or texture asset such as stone, wood, metal, fabric, tileable or seamless material imagery.",
+  "positive_rules": [],
+  "negative_rules": [],
+  "common_elements": [],
+  "color": null,
+  "detail": null
+}

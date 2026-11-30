@@ -1,0 +1,339 @@
+{
+  "schema_version": "1.0",
+  "models": [
+    {
+      "id": "z_image_turbo",
+      "display_name": "Z-Image Turbo",
+      "kind": "checkpoint",
+      "family": "z_image",
+      "roles": [
+        "general"
+      ],
+      "asset_types": [
+        "general_image"
+      ],
+      "styles": [
+        "general"
+      ],
+      "requires": [],
+      "trigger_words": [],
+      "local_path": null,
+      "availability": "installed",
+      "quality_status": "untested",
+      "commercial_status": "pending_license_review",
+      "notes": "Already present. Local path still needs to be registered.",
+      "themes": [],
+      "routing_requirements": {}
+    },
+    {
+      "id": "dreamshaper_xl_lightning",
+      "display_name": "DreamShaper XL Lightning",
+      "kind": "checkpoint",
+      "family": "sdxl",
+      "roles": [
+        "fantasy_environment"
+      ],
+      "asset_types": [
+        "environment",
+        "background",
+        "concept_art"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "requires": [],
+      "trigger_words": [],
+      "local_path": "models/image/checkpoints/DreamShaperXL_Lightning.safetensors",
+      "availability": "installed",
+      "quality_status": "untested",
+      "commercial_status": "pending_license_review",
+      "notes": "Fantasy / environment specialist.",
+      "themes": [
+        "fantasy"
+      ],
+      "routing_requirements": {}
+    },
+    {
+      "id": "realvisxl_v5_fp16",
+      "display_name": "RealVisXL V5.0 FP16",
+      "kind": "checkpoint",
+      "family": "sdxl",
+      "roles": [
+        "realism_photography"
+      ],
+      "asset_types": [
+        "object",
+        "material",
+        "product",
+        "character"
+      ],
+      "styles": [
+        "realism",
+        "photographic"
+      ],
+      "requires": [],
+      "trigger_words": [],
+      "local_path": "models/image/checkpoints/RealVisXL_V5.0_fp16.safetensors",
+      "availability": "installed",
+      "quality_status": "untested",
+      "commercial_status": "pending_license_review",
+      "notes": "Realism / photography specialist.",
+      "themes": [],
+      "routing_requirements": {
+        "style": [
+          "realism",
+          "photographic"
+        ]
+      }
+    },
+    {
+      "id": "flux2_klein_4b_fp8",
+      "display_name": "FLUX.2 Klein 4B FP8",
+      "kind": "checkpoint",
+      "family": "flux2",
+      "roles": [
+        "pixel_art_base"
+      ],
+      "asset_types": [
+        "inventory_icon",
+        "ui_icon",
+        "object",
+        "character",
+        "environment",
+        "illustration"
+      ],
+      "styles": [
+        "pixel_art"
+      ],
+      "requires": [],
+      "trigger_words": [],
+      "local_path": "models/image/checkpoints/flux-2-klein-4b-fp8.safetensors",
+      "availability": "installed",
+      "quality_status": "untested",
+      "commercial_status": "pending_license_review",
+      "notes": "Planned base for pixel-art branch.",
+      "themes": [],
+      "routing_requirements": {
+        "style": [
+          "pixel_art"
+        ]
+      }
+    },
+    {
+      "id": "limbicnation_pixel_art",
+      "display_name": "Limbicnation Pixel-Art LoRA",
+      "kind": "lora",
+      "family": "flux2",
+      "roles": [
+        "pixel_art_specialist"
+      ],
+      "asset_types": [
+        "inventory_icon",
+        "ui_icon",
+        "object",
+        "character",
+        "environment",
+        "illustration"
+      ],
+      "styles": [
+        "pixel_art"
+      ],
+      "requires": [
+        "flux2_klein_4b_fp8"
+      ],
+      "trigger_words": [],
+      "local_path": "models/image/loras/flux2/pytorch_lora_weights.comfyui.safetensors",
+      "availability": "installed",
+      "quality_status": "untested",
+      "commercial_status": "pending_license_review",
+      "notes": "Pixel-art specialist LoRA.",
+      "themes": [],
+      "routing_requirements": {
+        "style": [
+          "pixel_art"
+        ]
+      }
+    },
+    {
+      "id": "sd35_medium_fp8",
+      "display_name": "Stable Diffusion 3.5 Medium FP8",
+      "kind": "checkpoint",
+      "family": "sd35",
+      "roles": [
+        "fantasy_character",
+        "concept_art"
+      ],
+      "asset_types": [
+        "character",
+        "concept_art"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "requires": [],
+      "trigger_words": [],
+      "local_path": "models/image/checkpoints/sd3.5_medium_incl_clips_t5xxlfp8scaled.safetensors",
+      "availability": "installed",
+      "quality_status": "untested",
+      "commercial_status": "pending_license_review",
+      "notes": "Fantasy character / concept-art specialist.",
+      "themes": [
+        "fantasy"
+      ],
+      "routing_requirements": {}
+    },
+    {
+      "id": "illustrious_xl_v2_stable",
+      "display_name": "Illustrious XL v2.0-STABLE",
+      "kind": "checkpoint",
+      "family": "sdxl",
+      "roles": [
+        "illustration_stylized"
+      ],
+      "asset_types": [
+        "illustration",
+        "character",
+        "game_art"
+      ],
+      "styles": [
+        "stylized",
+        "anime_adjacent"
+      ],
+      "requires": [],
+      "trigger_words": [],
+      "local_path": "models/image/checkpoints/Illustrious-XL-v2.0.safetensors",
+      "availability": "installed",
+      "quality_status": "untested",
+      "commercial_status": "pending_license_review",
+      "notes": "Illustration / stylized specialist.",
+      "themes": [],
+      "routing_requirements": {}
+    },
+    {
+      "id": "sdxl_base_1_0",
+      "display_name": "Stable Diffusion XL Base 1.0",
+      "kind": "checkpoint",
+      "family": "sdxl",
+      "roles": [
+        "technical_backbone"
+      ],
+      "asset_types": [
+        "general_image"
+      ],
+      "styles": [
+        "neutral"
+      ],
+      "requires": [],
+      "trigger_words": [],
+      "local_path": "models/image/checkpoints/sd_xl_base_1.0.safetensors",
+      "availability": "installed",
+      "quality_status": "untested",
+      "commercial_status": "reviewed",
+      "license": "CreativeML Open RAIL++-M",
+      "notes": "Technical backbone for SDXL asset-type LoRAs.",
+      "themes": [],
+      "routing_requirements": {}
+    },
+    {
+      "id": "muapi_game_icon",
+      "display_name": "Muapi Game Icon",
+      "kind": "lora",
+      "family": "sdxl",
+      "roles": [
+        "inventory_icon"
+      ],
+      "asset_types": [
+        "inventory_icon",
+        "game_icon"
+      ],
+      "styles": [
+        "general"
+      ],
+      "requires": [
+        "sdxl_base_1_0"
+      ],
+      "trigger_words": [
+        "icon"
+      ],
+      "local_path": "models/image/loras/sdxl/game_icon/game-icon.safetensors",
+      "availability": "installed",
+      "quality_status": "untested",
+      "commercial_status": "reviewed",
+      "license": "OpenRAIL++",
+      "notes": "General inventory / game-icon branch.",
+      "themes": [],
+      "routing_requirements": {}
+    },
+    {
+      "id": "muapi_diablo_game_icon",
+      "display_name": "Muapi SDXL Game Icon Diablo Style",
+      "kind": "lora",
+      "family": "sdxl",
+      "roles": [
+        "inventory_icon_dark_fantasy"
+      ],
+      "asset_types": [
+        "inventory_icon",
+        "game_icon",
+        "loot_icon"
+      ],
+      "styles": [],
+      "requires": [
+        "sdxl_base_1_0"
+      ],
+      "trigger_words": [
+        "game icon"
+      ],
+      "local_path": "models/image/loras/sdxl/sdxl-game-icon-diablo-style-dataset.safetensors",
+      "availability": "installed",
+      "quality_status": "untested",
+      "commercial_status": "reviewed",
+      "license": "OpenRAIL++",
+      "notes": "Dark-fantasy / loot icon specialist.",
+      "themes": [
+        "dark_fantasy",
+        "fantasy"
+      ],
+      "routing_requirements": {
+        "theme": [
+          "dark_fantasy"
+        ]
+      }
+    },
+    {
+      "id": "muapi_minimalist_flat_icons",
+      "display_name": "Muapi Minimalist Flat Icons XL",
+      "kind": "lora",
+      "family": "sdxl",
+      "roles": [
+        "ui_gui_flat"
+      ],
+      "asset_types": [
+        "ui_icon",
+        "flat_icon",
+        "interface_element"
+      ],
+      "styles": [
+        "flat",
+        "minimal"
+      ],
+      "requires": [
+        "sdxl_base_1_0"
+      ],
+      "trigger_words": [],
+      "local_path": "models/image/loras/sdxl/minimalist-flat-icons-xl.safetensors",
+      "availability": "installed",
+      "quality_status": "untested",
+      "commercial_status": "reviewed",
+      "license": "OpenRAIL++",
+      "notes": "Flat / minimal UI and icon branch.",
+      "themes": [],
+      "routing_requirements": {
+        "style": [
+          "flat",
+          "minimal"
+        ]
+      }
+    }
+  ]
+}

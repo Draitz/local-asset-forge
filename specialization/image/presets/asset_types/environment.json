@@ -1,0 +1,10 @@
+{
+  "id": "environment",
+  "name": "Environment",
+  "description": "A scene, location, landscape, room, background or other world-space visual asset.",
+  "positive_rules": [],
+  "negative_rules": [],
+  "common_elements": [],
+  "color": null,
+  "detail": null
+}

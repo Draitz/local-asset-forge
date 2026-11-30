@@ -1,0 +1,333 @@
+{
+  "schema_version": "1.0",
+  "recipes": {
+    "sdxl_game_icon_v1": {
+      "recipe_id": "sdxl_game_icon_v1",
+      "kind": "preview",
+      "workflow_id": "sdxl_lora",
+      "workflow_family": "sdxl_lora",
+      "model_route": {
+        "selected_model": "muapi_game_icon",
+        "stack": ["sdxl_base_1_0", "muapi_game_icon"]
+      },
+      "base_model_id": "sdxl_base_1_0",
+      "adapter_id": "muapi_game_icon",
+      "settings": {
+        "checkpoint": "sd_xl_base_1.0.safetensors",
+        "lora_name": "sdxl\\game_icon\\game-icon.safetensors",
+        "strength_model": 0.8,
+        "strength_clip": 0.95,
+        "width": 1024,
+        "height": 1024,
+        "steps": 30,
+        "cfg": 5.0,
+        "sampler_name": "dpmpp_2m_sde",
+        "scheduler": "karras",
+        "denoise": 1.0,
+        "batch_size": 1
+      },
+      "prompt_policy": {
+        "style": "short_direct",
+        "trigger_words": ["icon"],
+        "max_positive_words": 60,
+        "max_negative_words": 40
+      },
+      "preview": {
+        "max_count": 6,
+        "expected_images_per_job": 1,
+        "output_type": "output",
+        "raw_preview": true
+      }
+    },
+    "sdxl_game_icon_refine_v1": {
+      "recipe_id": "sdxl_game_icon_refine_v1",
+      "kind": "refine",
+      "supported_actions": [
+        "more_like_this",
+        "change_color"
+      ],
+      "workflow_id": "sdxl_img2img",
+      "workflow_family": "sdxl_img2img",
+      "reference_method": "img2img",
+      "model_route": {
+        "selected_model": "muapi_game_icon",
+        "stack": [
+          "sdxl_base_1_0",
+          "muapi_game_icon"
+        ]
+      },
+      "base_model_id": "sdxl_base_1_0",
+      "adapter_id": "muapi_game_icon",
+      "origin_recipe_id": "sdxl_game_icon_v1",
+      "compatible_parent_recipes": {
+        "sdxl_game_icon_v1": {
+          "workflow_id": "sdxl_lora",
+          "workflow_family": "sdxl_lora"
+        },
+        "sdxl_game_icon_refine_v1": {
+          "workflow_id": "sdxl_img2img",
+          "workflow_family": "sdxl_img2img"
+        }
+      },
+      "settings": {
+        "checkpoint": "sd_xl_base_1.0.safetensors",
+        "lora_name": "sdxl\\game_icon\\game-icon.safetensors",
+        "strength_model": 0.8,
+        "strength_clip": 0.95,
+        "width": 1024,
+        "height": 1024,
+        "steps": 30,
+        "cfg": 5.0,
+        "sampler_name": "dpmpp_2m_sde",
+        "scheduler": "karras",
+        "batch_size": 1
+      },
+      "denoise_policy": {
+        "experimental": true,
+        "min": 0.01,
+        "max": 0.99,
+        "requires_explicit_value": true,
+        "experimental_default": 0.3,
+        "note": "Technical experiment bounds, not a validated quality range. experimental_default 0.3 is only the workflow template placeholder, not the tested action default. The runner still requires explicit denoise; action-specific preset recommendations follow below.",
+        "actions": {
+          "more_like_this": {
+            "presets": {
+              "very_close": {
+                "denoise": 0.30,
+                "qualitatively_validated": true
+              },
+              "close": {
+                "denoise": 0.45,
+                "qualitatively_validated": true
+              },
+              "balanced": {
+                "denoise": 0.60,
+                "qualitatively_validated": true
+              },
+              "creative": {
+                "denoise": 0.70,
+                "qualitatively_validated": true
+              }
+            },
+            "tested_default_preset": "balanced",
+            "tested_default_denoise": 0.60,
+            "unlisted_values_qualitatively_validated": false,
+            "benchmark": {
+              "session_id": "e2e_fantasy_potions_20260922_105427_d044e8fb",
+              "parent_candidate_id": "e2e_fantasy_potions_20260922_105427_d044e8fb_c002",
+              "parent_label": "c002",
+              "recipe_id": "sdxl_game_icon_refine_v1",
+              "workflow_id": "sdxl_img2img",
+              "model_stack": ["SDXL Base 1.0", "Muapi Game Icon"],
+              "width": 1024,
+              "height": 1024,
+              "steps": 30,
+              "cfg": 5.0,
+              "sampler_name": "dpmpp_2m_sde",
+              "scheduler": "karras",
+              "strength_model": 0.8,
+              "strength_clip": 0.95,
+              "batch_size": 1,
+              "tested_denoise_values": [0.30, 0.45, 0.60, 0.65, 0.70, 0.75],
+              "distinct_seeds_per_stage": 2,
+              "single_object": {"passed": 12, "total": 12, "method": "direct visual assessment"},
+              "evidence_directory": "projects/asset-forge/sessions/e2e_fantasy_potions_20260922_105427_d044e8fb/denoise_benchmark_c002_extended_20260922_100108_8a9cb647",
+              "evidence_files": ["verification.json", "visual_assessment.json"],
+              "scope": "Qualitative validation is limited to the marked presets, this recipe/workflow, parent c002 and the recorded stack/settings. Not a general SDXL recommendation or automatic production approval. Two different seeds per stage are a small sample; results do not establish a statistical quality threshold."
+            }
+          },
+          "change_color": {
+            "experimental": true,
+            "qualitatively_validated": false,
+            "tested_default_preset": null,
+            "tested_default_denoise": null,
+            "note": "No live color benchmark yet. Explicit denoise within 0.01-0.99 is required; more_like_this validation and defaults do not transfer to change_color."
+          }
+        }
+      },
+      "prompt_policy": {
+        "mode": "inherit_parent_exact",
+        "compose": false,
+        "actions": {
+          "change_color": {
+            "mode": "parent_color_edit_v1",
+            "constraints": {
+              "LOCK": ["basic silhouette", "proportions", "neck shape", "stopper", "base", "perspective", "game-icon style", "single object"],
+              "VARIABLE": ["primary color"],
+              "PREFERENCE": ["reflections", "highlights"]
+            }
+          }
+        }
+      },
+      "refine": {
+        "max_count": 6,
+        "expected_images_per_job": 1,
+        "output_type": "output"
+      }
+    },
+    "qwen_image_edit_2511_refine_v1": {
+      "recipe_id": "qwen_image_edit_2511_refine_v1",
+      "kind": "refine",
+      "supported_actions": ["change_color"],
+      "requires_explicit_selection": true,
+      "experimental": true,
+      "qualitatively_validated": false,
+      "workflow_id": "qwen_image_edit_2511",
+      "workflow_family": "qwen_image_edit",
+      "reference_method": "qwen_image_edit",
+      "parent_validation_recipe_id": "sdxl_game_icon_refine_v1",
+      "compatible_parent_recipes": {
+        "qwen_image_edit_2511_refine_v1": {
+          "workflow_id": "qwen_image_edit_2511",
+          "workflow_family": "qwen_image_edit",
+          "reference_method": "qwen_image_edit",
+          "refine_method": "qwen_image_edit"
+        }
+      },
+      "origin_recipe_id": "sdxl_game_icon_v1",
+      "base_model_id": "qwen_image_edit_2511_int8_convrot",
+      "adapter_id": null,
+      "model_ids": {
+        "diffusion_model": "qwen_image_edit_2511_int8_convrot.safetensors",
+        "text_encoder": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+        "vae": "qwen_image_vae.safetensors"
+      },
+      "settings_source": "recipe",
+      "settings": {
+        "unet_name": "qwen_image_edit_2511_int8_convrot.safetensors",
+        "weight_dtype": "default",
+        "clip_name": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+        "clip_type": "qwen_image",
+        "clip_device": "default",
+        "vae_name": "qwen_image_vae.safetensors",
+        "steps": 40,
+        "cfg": 4.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0,
+        "sampling_shift": 3.1,
+        "cfg_norm_strength": 1.0,
+        "cfg_norm_pre_cfg": false,
+        "lightning_enabled": false,
+        "positive_reference_method": "index_timestep_zero",
+        "negative_reference_method": "index_timestep_zero",
+        "output_format": "png",
+        "output_bit_depth": "8-bit",
+        "output_color_space": "sRGB"
+      },
+      "image_contract": {
+        "width": 1024,
+        "height": 1024,
+        "batch_size": 1,
+        "note": "Derived from a validated single-frame 1024x1024 PNG through the unchanged FluxKontextImageScale/VAE graph. These are not tunable workflow inputs. Qwen vision conditioning internally uses 384x384; reference latents/output remain 1024x1024. Alpha is not preserved by the RGB/VAE path."
+      },
+      "denoise_policy": {
+        "experimental": true,
+        "min": 1.0,
+        "max": 1.0,
+        "requires_explicit_value": true,
+        "tested_default_preset": null,
+        "tested_default_denoise": null,
+        "note": "Initial experiment pins the existing workflow baseline, including denoise 1.0. This is not a qualitatively validated production default."
+      },
+      "prompt_policy": {
+        "compose": false,
+        "actions": {
+          "change_color": {
+            "mode": "qwen_color_edit_v1",
+            "negative_prompt": "",
+            "requires_explicit_edit_instruction": true,
+            "constraints": {
+              "LOCK": ["basic silhouette", "proportions", "neck shape", "stopper", "base", "perspective", "composition", "game-icon style", "single object"],
+              "VARIABLE": ["primary color"],
+              "PREFERENCE": ["reflections", "highlights"]
+            }
+          }
+        }
+      },
+      "refine": {
+        "max_count": 2,
+        "expected_images_per_job": 1,
+        "output_type": "output"
+      }
+    },
+    "qwen_masked_edit_v1": {
+      "recipe_id": "qwen_masked_edit_v1",
+      "kind": "precision",
+      "requires_explicit_selection": true,
+      "experimental": true,
+      "qualitatively_validated": false,
+      "production_approved": false,
+      "supported_actions": [
+        "change_color"
+      ],
+      "workflow_id": "qwen_masked_edit_v1",
+      "workflow_family": "qwen_masked_edit",
+      "reference_method": "qwen_masked_edit",
+      "parent_validation_recipe_id": "qwen_image_edit_2511_refine_v1",
+      "compatible_parent_recipe_ids": [
+        "qwen_image_edit_2511_refine_v1"
+      ],
+      "base_model_id": "qwen_image_edit_2511_int8_convrot",
+      "adapter_id": null,
+      "model_ids": {
+        "diffusion_model": "qwen_image_edit_2511_int8_convrot.safetensors",
+        "text_encoder": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+        "vae": "qwen_image_vae.safetensors"
+      },
+      "settings": {
+        "unet_name": "qwen_image_edit_2511_int8_convrot.safetensors",
+        "weight_dtype": "default",
+        "clip_name": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+        "clip_type": "qwen_image",
+        "clip_device": "default",
+        "vae_name": "qwen_image_vae.safetensors",
+        "steps": 40,
+        "cfg": 4.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0,
+        "sampling_shift": 3.1,
+        "cfg_norm_strength": 1.0,
+        "cfg_norm_pre_cfg": false,
+        "lightning_enabled": false,
+        "positive_reference_method": "index_timestep_zero",
+        "negative_reference_method": "index_timestep_zero",
+        "output_format": "png",
+        "output_bit_depth": "8-bit",
+        "output_color_space": "sRGB"
+      },
+      "image_contract": {
+        "width": 1024,
+        "height": 1024,
+        "batch_size": 1,
+        "gpu_parent_modes": [
+          "RGB"
+        ],
+        "note": "Initial GPU graph accepts RGB parents only. CPU composite and decoded pixel gate support RGB/RGBA. No silent alpha loss or geometry change."
+      },
+      "mask_contract": {
+        "mode": "L",
+        "bit_depth": 8,
+        "convention": "white_edit",
+        "allowed_values": [
+          0,
+          255
+        ],
+        "empty_mask": "reject",
+        "full_white_mask": "flag_explicitly",
+        "blend_outside_allowed": 0
+      },
+      "precision": {
+        "max_count": 2,
+        "expected_candidate_images_per_job": 1,
+        "expected_artifact_images_per_job": 2,
+        "output_type": "output",
+        "protected_pixel_tolerance": 0,
+        "tested_default_preset": null,
+        "tested_default_denoise": null
+      },
+      "note": "Qwen generates a full raw edit; a separate composite preserves the parent outside the explicit mask. Candidate acceptance requires a decoded RGBA comparison after saving. No new generation settings or production approval."
+    }
+  }
+}

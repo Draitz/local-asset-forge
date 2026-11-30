@@ -1,0 +1,20 @@
+﻿{
+  "id": "object_item",
+  "type": "task",
+  "version": "1.0",
+  "name": "Object / Item",
+  "description": "Individual objects, props, weapons, tools and inventory items.",
+  "positive_rules": [
+    "Keep the object as the clear subject.",
+    "Use readable and physically plausible geometry.",
+    "Keep materials visually distinct.",
+    "Preserve symmetry where appropriate.",
+    "Use an uncluttered presentation unless context is explicitly requested."
+  ],
+  "negative_rules": [
+    "Do not add unrelated props.",
+    "Avoid malformed or disconnected geometry.",
+    "Avoid unnecessary background clutter.",
+    "Do not duplicate object parts."
+  ]
+}

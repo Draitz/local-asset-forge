@@ -1,0 +1,26 @@
+﻿{
+  "id": "scifi",
+  "type": "theme",
+  "version": "1.0",
+  "name": "Sci-Fi",
+  "description": "Science-fiction environments, objects and characters.",
+  "positive_rules": [
+    "Use a coherent technological design language.",
+    "Keep interfaces, machinery and architecture visually related.",
+    "Technology should appear intentionally engineered rather than random.",
+    "Use clear material separation between metal, composite, glass and illuminated elements."
+  ],
+  "common_elements": [
+    "advanced technology",
+    "modular structures",
+    "energy systems",
+    "synthetic materials",
+    "industrial components",
+    "futuristic interfaces"
+  ],
+  "negative_rules": [
+    "Avoid random glowing lines without structural purpose.",
+    "Avoid mixing unrelated technology eras unless requested.",
+    "Do not automatically make every sci-fi scene cyberpunk."
+  ]
+}

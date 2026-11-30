@@ -1,0 +1,216 @@
+{
+  "schema_version": "1.0",
+  "profiles": {
+    "inventory_icon": {
+      "pass_score": 82,
+      "review_score": 65,
+      "weights": {
+        "subject_correctness": 0.25,
+        "requested_properties": 0.2,
+        "silhouette_readability": 0.15,
+        "composition": 0.1,
+        "artifact_quality": 0.15,
+        "background_cleanliness": 0.1,
+        "style_match": 0.05
+      },
+      "hard_fail_flags": [
+        "subject_mismatch",
+        "major_artifact",
+        "multiple_unrequested_subjects",
+        "severe_crop"
+      ],
+      "production_pass_score": 80,
+      "production_review_score": 60,
+      "production_weights": {
+        "professional_finish": 0.15,
+        "shape_quality": 0.15,
+        "material_quality": 0.1,
+        "detail_control": 0.1,
+        "edge_quality": 0.15,
+        "visual_polish": 0.15,
+        "small_size_readability": 0.1,
+        "commercial_readiness": 0.1
+      }
+    },
+    "ui_icon": {
+      "pass_score": 85,
+      "review_score": 70,
+      "weights": {
+        "subject_correctness": 0.2,
+        "requested_properties": 0.15,
+        "silhouette_readability": 0.2,
+        "composition": 0.15,
+        "artifact_quality": 0.1,
+        "background_cleanliness": 0.1,
+        "style_match": 0.1
+      },
+      "hard_fail_flags": [
+        "subject_mismatch",
+        "major_artifact",
+        "severe_crop"
+      ],
+      "production_pass_score": 82,
+      "production_review_score": 65,
+      "production_weights": {
+        "professional_finish": 0.15,
+        "shape_quality": 0.15,
+        "material_quality": 0.1,
+        "detail_control": 0.1,
+        "edge_quality": 0.15,
+        "visual_polish": 0.15,
+        "small_size_readability": 0.1,
+        "commercial_readiness": 0.1
+      }
+    },
+    "object": {
+      "pass_score": 80,
+      "review_score": 65,
+      "weights": {
+        "subject_correctness": 0.3,
+        "requested_properties": 0.25,
+        "silhouette_readability": 0.05,
+        "composition": 0.1,
+        "artifact_quality": 0.2,
+        "background_cleanliness": 0.05,
+        "style_match": 0.05
+      },
+      "hard_fail_flags": [
+        "subject_mismatch",
+        "major_artifact",
+        "severe_crop"
+      ],
+      "production_pass_score": 78,
+      "production_review_score": 60,
+      "production_weights": {
+        "professional_finish": 0.15,
+        "shape_quality": 0.15,
+        "material_quality": 0.1,
+        "detail_control": 0.1,
+        "edge_quality": 0.15,
+        "visual_polish": 0.15,
+        "small_size_readability": 0.1,
+        "commercial_readiness": 0.1
+      }
+    },
+    "character": {
+      "pass_score": 82,
+      "review_score": 65,
+      "weights": {
+        "subject_correctness": 0.25,
+        "requested_properties": 0.2,
+        "silhouette_readability": 0.05,
+        "composition": 0.1,
+        "artifact_quality": 0.25,
+        "background_cleanliness": 0.05,
+        "style_match": 0.1
+      },
+      "hard_fail_flags": [
+        "subject_mismatch",
+        "major_artifact",
+        "severe_anatomy_error",
+        "severe_crop"
+      ],
+      "production_pass_score": 82,
+      "production_review_score": 65,
+      "production_weights": {
+        "professional_finish": 0.15,
+        "shape_quality": 0.15,
+        "material_quality": 0.1,
+        "detail_control": 0.1,
+        "edge_quality": 0.15,
+        "visual_polish": 0.15,
+        "small_size_readability": 0.1,
+        "commercial_readiness": 0.1
+      }
+    },
+    "environment": {
+      "pass_score": 80,
+      "review_score": 65,
+      "weights": {
+        "subject_correctness": 0.2,
+        "requested_properties": 0.2,
+        "silhouette_readability": 0.0,
+        "composition": 0.2,
+        "artifact_quality": 0.2,
+        "background_cleanliness": 0.05,
+        "style_match": 0.15
+      },
+      "hard_fail_flags": [
+        "subject_mismatch",
+        "major_artifact"
+      ],
+      "production_pass_score": 80,
+      "production_review_score": 65,
+      "production_weights": {
+        "professional_finish": 0.15,
+        "shape_quality": 0.15,
+        "material_quality": 0.1,
+        "detail_control": 0.1,
+        "edge_quality": 0.15,
+        "visual_polish": 0.15,
+        "small_size_readability": 0.1,
+        "commercial_readiness": 0.1
+      }
+    },
+    "illustration": {
+      "pass_score": 82,
+      "review_score": 65,
+      "weights": {
+        "subject_correctness": 0.2,
+        "requested_properties": 0.2,
+        "silhouette_readability": 0.05,
+        "composition": 0.15,
+        "artifact_quality": 0.2,
+        "background_cleanliness": 0.05,
+        "style_match": 0.15
+      },
+      "hard_fail_flags": [
+        "subject_mismatch",
+        "major_artifact",
+        "severe_anatomy_error"
+      ],
+      "production_pass_score": 82,
+      "production_review_score": 65,
+      "production_weights": {
+        "professional_finish": 0.15,
+        "shape_quality": 0.15,
+        "material_quality": 0.1,
+        "detail_control": 0.1,
+        "edge_quality": 0.15,
+        "visual_polish": 0.15,
+        "small_size_readability": 0.1,
+        "commercial_readiness": 0.1
+      }
+    },
+    "texture": {
+      "pass_score": 85,
+      "review_score": 70,
+      "weights": {
+        "subject_correctness": 0.2,
+        "requested_properties": 0.25,
+        "silhouette_readability": 0.0,
+        "composition": 0.05,
+        "artifact_quality": 0.25,
+        "background_cleanliness": 0.05,
+        "style_match": 0.2
+      },
+      "hard_fail_flags": [
+        "subject_mismatch",
+        "major_artifact",
+        "obvious_texture_seam"
+      ],
+      "production_pass_score": 85,
+      "production_review_score": 70,
+      "production_weights": {
+        "professional_finish": 0.15,
+        "shape_quality": 0.15,
+        "material_quality": 0.1,
+        "detail_control": 0.1,
+        "edge_quality": 0.15,
+        "visual_polish": 0.15,
+        "small_size_readability": 0.1,
+        "commercial_readiness": 0.1
+      }
+    }
+  }
+}

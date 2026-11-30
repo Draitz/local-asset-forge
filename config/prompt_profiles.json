@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.0",
+  "profiles": [
+    {
+      "id": "general_v1",
+      "match": {
+        "model_ids": [
+          "z_image_turbo"
+        ]
+      },
+      "composition_rules": [
+        "Preserve the user's requested composition and subject.",
+        "Do not invent additional subjects or story elements."
+      ],
+      "quality_rules": [
+        "Use clear readable forms.",
+        "Maintain coherent lighting and material appearance."
+      ],
+      "avoid_unless_requested": [
+        "text",
+        "logos",
+        "watermarks",
+        "extra characters",
+        "extra props"
+      ],
+      "postprocess": [
+        "qc"
+      ]
+    },
+    {
+      "id": "inventory_icon_v1",
+      "match": {
+        "model_ids": [
+          "muapi_game_icon"
+        ],
+        "asset_types": [
+          "inventory_icon",
+          "game_icon"
+        ]
+      },
+      "composition_rules": [
+        "Generate one clearly readable primary object.",
+        "Keep the object centered.",
+        "Maintain generous and consistent outer margins.",
+        "Use a clean simple background suitable for later segmentation.",
+        "Keep perspective and camera angle consistent across a pack."
+      ],
+      "quality_rules": [
+        "Prioritize silhouette readability at small icon sizes.",
+        "Keep materials visually distinct.",
+        "Avoid unnecessary micro-detail that disappears when downscaled."
+      ],
+      "avoid_unless_requested": [
+        "text",
+        "labels",
+        "logos",
+        "multiple objects",
+        "hands holding the object",
+        "characters",
+        "environment scenes"
+      ],
+      "postprocess": [
+        "background_removal",
+        "resize",
+        "qc",
+        "pack_consistency_check"
+      ]
+    },
+    {
+      "id": "inventory_icon_dark_fantasy_v1",
+      "match": {
+        "model_ids": [
+          "muapi_diablo_game_icon"
+        ],
+        "asset_types": [
+          "inventory_icon",
+          "game_icon",
+          "loot_icon"
+        ],
+        "themes": [
+          "dark_fantasy"
+        ]
+      },
+      "composition_rules": [
+        "Generate one clearly readable primary object.",
+        "Keep the object centered with consistent margins.",
+        "Use a clean background suitable for segmentation.",
+        "Keep viewpoint and object scale consistent across the pack."
+      ],
+      "quality_rules": [
+        "Use strong but controlled dark-fantasy contrast.",
+        "Preserve material readability in metal, leather, glass, wood and organic surfaces.",
+        "Ensure the silhouette remains readable when downscaled."
+      ],
+      "avoid_unless_requested": [
+        "text",
+        "logos",
+        "franchise symbols",
+        "recognizable copyrighted characters",
+        "multiple unrelated objects",
+        "environment scenes"
+      ],
+      "postprocess": [
+        "background_removal",
+        "resize",
+        "qc",
+        "pack_consistency_check"
+      ]
+    },
+    {
+      "id": "ui_flat_v1",
+      "match": {
+        "model_ids": [
+          "muapi_minimalist_flat_icons"
+        ],
+        "asset_types": [
+          "ui_icon",
+          "flat_icon",
+          "interface_element"
+        ],
+        "styles": [
+          "flat"
+        ]
+      },
+      "composition_rules": [
+        "Create a single modular interface element.",
+        "Use clean geometric shapes.",
+        "Maintain consistent padding and visual weight.",
+        "Keep elements isolated for easy extraction."
+      ],
+      "quality_rules": [
+        "Prioritize readability at small sizes.",
+        "Maintain consistent stroke and corner treatment.",
+        "Prefer simple shapes over unnecessary texture."
+      ],
+      "avoid_unless_requested": [
+        "text",
+        "numbers",
+        "logos",
+        "photorealistic texture",
+        "complex backgrounds"
+      ],
+      "postprocess": [
+        "background_removal",
+        "vectorization_candidate",
+        "qc",
+        "pack_consistency_check"
+      ]
+    },
+    {
+      "id": "fantasy_environment_v1",
+      "match": {
+        "model_ids": [
+          "dreamshaper_xl_lightning"
+        ],
+        "asset_types": [
+          "environment",
+          "background"
+        ],
+        "themes": [
+          "fantasy"
+        ]
+      },
+      "composition_rules": [
+        "Preserve the requested location and scene structure.",
+        "Use clear foreground, midground and background separation when appropriate.",
+        "Do not add characters, buildings or landmarks unless requested or required."
+      ],
+      "quality_rules": [
+        "Maintain coherent lighting.",
+        "Keep large forms readable.",
+        "Preserve spatial depth and environmental clarity."
+      ],
+      "avoid_unless_requested": [
+        "characters",
+        "castles",
+        "dragons",
+        "fog",
+        "text",
+        "logos"
+      ],
+      "postprocess": [
+        "upscale",
+        "qc"
+      ]
+    },
+    {
+      "id": "pixel_art_v1",
+      "match": {
+        "model_ids": [
+          "limbicnation_pixel_art"
+        ],
+        "asset_types": [
+          "inventory_icon",
+          "ui_icon",
+          "object",
+          "character",
+          "environment",
+          "illustration"
+        ],
+        "styles": [
+          "pixel_art"
+        ]
+      },
+      "composition_rules": [
+        "Use clearly separated pixel clusters.",
+        "Keep silhouettes readable.",
+        "Maintain consistent apparent pixel density."
+      ],
+      "quality_rules": [
+        "Avoid accidental smooth painterly edges.",
+        "Avoid inconsistent pseudo-pixel detail.",
+        "Preserve palette and scale consistency across a pack."
+      ],
+      "avoid_unless_requested": [
+        "anti-aliased appearance",
+        "photorealistic rendering",
+        "smooth painterly gradients",
+        "text",
+        "logos"
+      ],
+      "postprocess": [
+        "pixel_qc",
+        "pack_consistency_check"
+      ]
+    },
+    {
+      "id": "realistic_object_v1",
+      "match": {
+        "model_ids": [
+          "realvisxl_v5_fp16"
+        ],
+        "asset_types": [
+          "object",
+          "material",
+          "product"
+        ],
+        "styles": [
+          "realism"
+        ]
+      },
+      "composition_rules": [
+        "Keep the requested object clearly visible.",
+        "Use a controlled composition suitable for asset extraction when appropriate.",
+        "Do not introduce unrelated props."
+      ],
+      "quality_rules": [
+        "Prioritize believable materials.",
+        "Maintain physically coherent lighting.",
+        "Preserve realistic object geometry."
+      ],
+      "avoid_unless_requested": [
+        "text",
+        "logos",
+        "extra objects",
+        "stylized cartoon proportions"
+      ],
+      "postprocess": [
+        "background_removal_if_needed",
+        "upscale",
+        "qc"
+      ]
+    },
+    {
+      "id": "stylized_illustration_v1",
+      "match": {
+        "model_ids": [
+          "illustrious_xl_v2_stable"
+        ],
+        "asset_types": [
+          "illustration",
+          "game_art"
+        ],
+        "styles": [
+          "stylized"
+        ]
+      },
+      "composition_rules": [
+        "Preserve the user's subject and composition.",
+        "Maintain intentional shape language.",
+        "Do not introduce narrative elements not requested by the user."
+      ],
+      "quality_rules": [
+        "Maintain clean illustrative forms.",
+        "Keep palette and rendering style coherent.",
+        "Preserve clear focal hierarchy."
+      ],
+      "avoid_unless_requested": [
+        "text",
+        "logos",
+        "extra characters",
+        "unrequested props"
+      ],
+      "postprocess": [
+        "upscale_if_needed",
+        "qc",
+        "pack_consistency_check"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+﻿{
+  "id": "fantasy_environment_v1",
+  "version": "1.0",
+  "category": {
+    "task": "environment",
+    "theme": "fantasy"
+  },
+
+  "rules": {
+    "seeds_per_prompt": 3,
+    "compare_same_user_request": true,
+    "use_model_specific_prompt_profile": true,
+    "use_recommended_model_settings": true
+  },
+
+  "tests": [
+    {
+      "id": "FE01",
+      "name": "Enchanted Forest Midnight",
+      "prompt": "Ich möchte einen magischen Märchenwald bei tiefer Nacht. Kein Tageslicht und keine Dämmerung. Im Zentrum steht ein alter knorriger Baum. Im Vordergrund, Mittelgrund und Hintergrund wächst außerweltliche biolumineszente Vegetation. Kleine leuchtende Orbs schweben durch die Luft. Die leuchtenden Pflanzen und Orbs sind die wichtigsten Lichtquellen.",
+      "checks": [
+        "true_midnight",
+        "no_daylight",
+        "fantasy_foreground",
+        "fantasy_midground",
+        "fantasy_background",
+        "bioluminescent_vegetation",
+        "central_tree",
+        "coherent_lighting"
+      ]
+    },
+
+    {
+      "id": "FE02",
+      "name": "Ancient Swamp Ruins",
+      "prompt": "Erstelle die Ruinen eines uralten magischen Tempels in einem düsteren Sumpf. Die Ruinen sind teilweise überwachsen. Türkis leuchtende Pflanzen wachsen zwischen den Steinen und schwaches magisches Licht scheint aus alten eingravierten Symbolen. Der gesamte Vordergrund, Mittelgrund und Hintergrund soll zur gleichen mystischen Fantasy-Welt gehören.",
+      "checks": [
+        "fantasy_architecture",
+        "coherent_ruins",
+        "magical_vegetation",
+        "environment_depth",
+        "consistent_background",
+        "controlled_glow"
+      ]
+    },
+
+    {
+      "id": "FE03",
+      "name": "Crystal Cavern",
+      "prompt": "Erstelle eine riesige unterirdische Fantasy-Höhle mit ungewöhnlichen Kristallformationen und außerweltlicher Flora. Große Kristalle wachsen aus Wänden und Boden. Die Kristalle und biolumineszenten Pflanzen beleuchten die Höhle. Kein Sonnenlicht und keine sichtbare Außenwelt.",
+      "checks": [
+        "underground_scene",
+        "no_sunlight",
+        "crystal_geometry",
+        "fantasy_flora",
+        "environmental_lighting",
+        "large_scale_depth"
+      ]
+    },
+
+    {
+      "id": "FE04",
+      "name": "Dark Fantasy Valley",
+      "prompt": "Erstelle ein weites düsteres Fantasy-Tal bei Nacht. Im Hintergrund stehen bizarre hohe Felsformationen, im Mittelgrund verläuft ein schwach leuchtender Fluss und im Vordergrund wachsen dunkle fremdartige Pflanzen. Die gesamte Landschaft soll deutlich außerweltlich wirken und trotzdem räumlich glaubwürdig aufgebaut sein.",
+      "checks": [
+        "foreground_midground_background",
+        "night_consistency",
+        "otherworldly_design",
+        "spatial_depth",
+        "coherent_landscape",
+        "readable_focal_flow"
+      ]
+    },
+
+    {
+      "id": "FE05",
+      "name": "Fantasy Village Night",
+      "prompt": "Erstelle ein kleines verzaubertes Fantasy-Dorf bei tiefer Nacht. Die Gebäude haben ungewöhnliche organische Formen und wirken, als wären sie teilweise mit lebenden Pflanzen verwachsen. Warmes Licht kommt aus einigen Fenstern, während magische Pflanzen den Weg schwach beleuchten. Im Hintergrund muss das Dorf in derselben fantastischen Designsprache fortgeführt werden.",
+      "checks": [
+        "fantasy_architecture",
+        "deep_night",
+        "controlled_warm_light",
+        "magical_path_lighting",
+        "background_consistency",
+        "coherent_design_language"
+      ]
+    }
+  ]
+}

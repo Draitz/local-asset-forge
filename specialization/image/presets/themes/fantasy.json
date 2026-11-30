@@ -1,0 +1,27 @@
+﻿{
+  "id": "fantasy",
+  "type": "theme",
+  "version": "1.0",
+  "name": "Fantasy",
+  "description": "Magical and otherworldly fantasy settings, characters and objects.",
+  "positive_rules": [
+    "Fantasy elements should feel intentionally integrated into the world.",
+    "Magic should be expressed through concrete visible features rather than vague adjectives alone.",
+    "Use unusual flora, architecture, materials or light sources when requested.",
+    "Magical environments should remain coherent across foreground, midground and background.",
+    "Otherworldly elements should still have readable physical structure."
+  ],
+  "common_elements": [
+    "magic",
+    "enchanted vegetation",
+    "ancient ruins",
+    "mystical light",
+    "fantasy architecture",
+    "unusual natural formations"
+  ],
+  "negative_rules": [
+    "Do not automatically add elves, dragons or castles.",
+    "Do not interpret fantasy as generic medieval imagery.",
+    "Do not make magical scenes look ordinary unless requested."
+  ]
+}

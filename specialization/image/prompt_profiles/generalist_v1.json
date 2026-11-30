@@ -1,0 +1,34 @@
+﻿{
+  "id": "generalist_v1",
+  "version": "1.0",
+  "name": "Generalist Prompt Profile",
+
+  "purpose": "Default prompt transformation for general image generation.",
+
+  "strategy": {
+    "language": "english",
+    "format": "coherent_natural_language",
+    "detail_level": "moderate",
+    "creative_invention": "minimal"
+  },
+
+  "positive_rules": [
+    "Preserve all explicitly requested content.",
+    "Do not invent unspecified characters, objects, scenery or story elements.",
+    "Clarify spatial relationships when useful.",
+    "Clarify difficult object geometry when useful.",
+    "Preserve explicitly requested visual styles.",
+    "If no visual style is specified, remain stylistically neutral.",
+    "Use concrete visible descriptions instead of vague quality language."
+  ],
+
+  "negative_rules": [
+    "Do not add photorealism unless requested.",
+    "Do not add cinematic styling unless requested.",
+    "Do not add fantasy, anime, illustration or other style labels unless requested.",
+    "Do not change the user's intended age, clothing, pose, equipment or environment.",
+    "Do not add technical workflow settings to the image prompt."
+  ],
+
+  "negative_prompt_strategy": "technical_failures_only"
+}

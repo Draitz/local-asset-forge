@@ -1,0 +1,20 @@
+﻿{
+  "id": "character",
+  "type": "task",
+  "version": "1.0",
+  "name": "Character",
+  "description": "Single characters, creatures and character concepts.",
+  "positive_rules": [
+    "Keep the character clearly readable.",
+    "Preserve requested clothing, equipment and physical traits.",
+    "Maintain plausible anatomy and limb placement.",
+    "Describe important equipment and its position clearly.",
+    "Use a readable silhouette."
+  ],
+  "negative_rules": [
+    "Do not invent extra weapons or accessories.",
+    "Avoid duplicated limbs or equipment.",
+    "Avoid unclear hand-object interactions.",
+    "Do not crop important requested body parts unless explicitly requested."
+  ]
+}

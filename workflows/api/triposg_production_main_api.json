@@ -1,0 +1,179 @@
+{
+  "67": {
+    "inputs": {
+      "filename_prefix": "master/asset_master",
+      "image": "",
+      "mesh": [
+        "93",
+        0
+      ]
+    },
+    "class_type": "SaveGLB",
+    "_meta": {
+      "title": "Save 3D Model"
+    }
+  },
+  "83": {
+    "inputs": {
+      "model": "VAST-AI/TripoSG"
+    },
+    "class_type": "TripoSGModelLoader",
+    "_meta": {
+      "title": "TripoSG Model Loader"
+    }
+  },
+  "85": {
+    "inputs": {
+      "image": "ComfyUI_temp_oyjpu_00001_.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image"
+    }
+  },
+  "86": {
+    "inputs": {
+      "image": [
+        "94",
+        0
+      ]
+    },
+    "class_type": "TripoSGPrepareImage",
+    "_meta": {
+      "title": "TripoSG Prepare Image"
+    }
+  },
+  "92": {
+    "inputs": {
+      "seed": 0,
+      "steps": 50,
+      "cfg": 7,
+      "model": [
+        "83",
+        0
+      ],
+      "image": [
+        "86",
+        0
+      ]
+    },
+    "class_type": "TripoSGInference",
+    "_meta": {
+      "title": "TripoSG Inference"
+    }
+  },
+  "93": {
+    "inputs": {
+      "trimesh": [
+        "92",
+        0
+      ]
+    },
+    "class_type": "TrimeshToMESH",
+    "_meta": {
+      "title": "Trimesh to Mesh"
+    }
+  },
+  "94": {
+    "inputs": {
+      "model": "RMBG-2.0",
+      "sensitivity": 1,
+      "process_res": 1024,
+      "mask_blur": 0,
+      "mask_offset": 0,
+      "invert_output": false,
+      "refine_foreground": false,
+      "background": "Alpha",
+      "background_color": "#222222",
+      "image": [
+        "85",
+        0
+      ]
+    },
+    "class_type": "RMBG",
+    "_meta": {
+      "title": "Remove Background (RMBG)"
+    }
+  },
+  "96": {
+    "inputs": {
+      "filename_prefix": "game_150k/asset_150k",
+      "image": "",
+      "mesh": [
+        "101",
+        0
+      ]
+    },
+    "class_type": "SaveGLB",
+    "_meta": {
+      "title": "Save 3D Model"
+    }
+  },
+  "99": {
+    "inputs": {
+      "filename_prefix": "game_50k/asset_50k",
+      "image": "",
+      "mesh": [
+        "102",
+        0
+      ]
+    },
+    "class_type": "SaveGLB",
+    "_meta": {
+      "title": "Save 3D Model"
+    }
+  },
+  "100": {
+    "inputs": {
+      "filename_prefix": "game_15k/asset_15k",
+      "image": "",
+      "mesh": [
+        "103",
+        0
+      ]
+    },
+    "class_type": "SaveGLB",
+    "_meta": {
+      "title": "Save 3D Model"
+    }
+  },
+  "101": {
+    "inputs": {
+      "target_faces": 150000,
+      "mesh": [
+        "93",
+        0
+      ]
+    },
+    "class_type": "LocalSimplifyMesh",
+    "_meta": {
+      "title": "Local Simplify Mesh"
+    }
+  },
+  "102": {
+    "inputs": {
+      "target_faces": 50000,
+      "mesh": [
+        "93",
+        0
+      ]
+    },
+    "class_type": "LocalSimplifyMesh",
+    "_meta": {
+      "title": "Local Simplify Mesh"
+    }
+  },
+  "103": {
+    "inputs": {
+      "target_faces": 15000,
+      "mesh": [
+        "93",
+        0
+      ]
+    },
+    "class_type": "LocalSimplifyMesh",
+    "_meta": {
+      "title": "Local Simplify Mesh"
+    }
+  }
+}

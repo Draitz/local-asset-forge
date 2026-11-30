@@ -1,0 +1,10 @@
+{
+  "id": "character",
+  "name": "Character",
+  "description": "A person, creature, monster or other character-focused visual asset.",
+  "positive_rules": [],
+  "negative_rules": [],
+  "common_elements": [],
+  "color": null,
+  "detail": null
+}

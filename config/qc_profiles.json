@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "profiles": {
+    "inventory_icon": {
+      "allowed_formats": [
+        "PNG"
+      ],
+      "min_width": 512,
+      "min_height": 512,
+      "required_aspect_ratio": 1.0,
+      "aspect_ratio_tolerance": 0.02,
+      "require_alpha": true,
+      "min_margin_ratio": 0.04
+    },
+    "ui_icon": {
+      "allowed_formats": [
+        "PNG"
+      ],
+      "min_width": 512,
+      "min_height": 512,
+      "required_aspect_ratio": 1.0,
+      "aspect_ratio_tolerance": 0.02,
+      "require_alpha": true,
+      "min_margin_ratio": 0.04
+    },
+    "object": {
+      "allowed_formats": [
+        "PNG",
+        "JPEG",
+        "WEBP"
+      ],
+      "min_width": 512,
+      "min_height": 512,
+      "required_aspect_ratio": null,
+      "aspect_ratio_tolerance": null,
+      "require_alpha": false,
+      "min_margin_ratio": null
+    },
+    "character": {
+      "allowed_formats": [
+        "PNG",
+        "JPEG",
+        "WEBP"
+      ],
+      "min_width": 512,
+      "min_height": 512,
+      "required_aspect_ratio": null,
+      "aspect_ratio_tolerance": null,
+      "require_alpha": false,
+      "min_margin_ratio": null
+    },
+    "environment": {
+      "allowed_formats": [
+        "PNG",
+        "JPEG",
+        "WEBP"
+      ],
+      "min_width": 1024,
+      "min_height": 512,
+      "required_aspect_ratio": null,
+      "aspect_ratio_tolerance": null,
+      "require_alpha": false,
+      "min_margin_ratio": null
+    },
+    "illustration": {
+      "allowed_formats": [
+        "PNG",
+        "JPEG",
+        "WEBP"
+      ],
+      "min_width": 1024,
+      "min_height": 1024,
+      "required_aspect_ratio": null,
+      "aspect_ratio_tolerance": null,
+      "require_alpha": false,
+      "min_margin_ratio": null
+    },
+    "texture": {
+      "allowed_formats": [
+        "PNG"
+      ],
+      "min_width": 1024,
+      "min_height": 1024,
+      "required_aspect_ratio": 1.0,
+      "aspect_ratio_tolerance": 0.02,
+      "require_alpha": false,
+      "min_margin_ratio": null
+    }
+  }
+}

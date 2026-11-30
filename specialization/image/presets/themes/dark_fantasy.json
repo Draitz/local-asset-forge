@@ -1,0 +1,10 @@
+{
+  "id": "dark_fantasy",
+  "name": "Dark Fantasy",
+  "description": "Clearly dark-fantasy content with grim, occult, macabre or corrupted fantasy themes.",
+  "positive_rules": [],
+  "negative_rules": [],
+  "common_elements": [],
+  "color": null,
+  "detail": null
+}

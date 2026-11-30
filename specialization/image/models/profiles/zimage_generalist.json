@@ -1,0 +1,52 @@
+﻿{
+  "id": "zimage_generalist",
+  "name": "Z-Image Generalist",
+  "family": "z-image",
+  "category": "generalist",
+  "runtime": "comfyui",
+  "workflow_file": "workflows/api/image_generate_base.json",
+  "executor": "generate_image",
+  "local": true,
+
+  "license": {
+    "status": "unverified",
+    "commercial_use_allowed": false,
+    "notes": "Existing local baseline model. Do not treat as commercially approved until license is verified."
+  },
+
+  "supports": {
+    "tasks": [
+      "environment",
+      "character",
+      "object_item"
+    ],
+    "themes": [
+      "fantasy",
+      "medieval",
+      "scifi",
+      null
+    ],
+    "styles": [
+      "realism",
+      "stylized",
+      "pixel_art",
+      null
+    ]
+  },
+
+  "strengths": [
+    "fast local baseline generation",
+    "good as fallback model",
+    "useful for early ideation and testing"
+  ],
+
+  "weaknesses": [
+    "limited prompt fidelity on specialized fantasy scenes",
+    "can struggle with strong stylistic consistency",
+    "not ideal as final specialized model"
+  ],
+
+  "prompt_profile": "generalist_v1",
+  "priority": 1,
+  "enabled": true
+}

@@ -1,0 +1,64 @@
+﻿{
+  "id": "fantasy_environment_v1",
+  "version": "1.0",
+  "name": "Fantasy Environment Prompt Profile",
+
+  "purpose": "Prompt transformation for coherent fantasy environments and magical scenes.",
+
+  "strategy": {
+    "language": "english",
+    "format": "structured_natural_language",
+    "detail_level": "high",
+    "creative_invention": "controlled"
+  },
+
+  "priority_order": [
+    "scene identity",
+    "time and lighting conditions",
+    "main focal subject",
+    "foreground",
+    "midground",
+    "background",
+    "fantasy features",
+    "atmosphere",
+    "style if explicitly requested"
+  ],
+
+  "positive_rules": [
+    "Translate abstract fantasy concepts into concrete visible features.",
+    "Apply the fantasy language consistently across foreground, midground and background.",
+    "Describe the primary light sources explicitly.",
+    "Keep atmospheric effects consistent with the requested time of day.",
+    "Use unusual but coherent vegetation, materials, architecture or natural formations when the user requests magical or otherworldly elements.",
+    "Maintain a strong readable focal point.",
+    "Preserve spatial depth rather than concentrating all magical detail near the camera.",
+    "If the user requests deep night, describe true night conditions explicitly.",
+    "When magical illumination is requested, state what objects emit the light and how that light affects the surrounding environment."
+  ],
+
+  "night_rules": [
+    "Deep night must not become dusk or twilight.",
+    "No daylight glow should remain unless explicitly requested.",
+    "The distant background must obey the same night lighting as the foreground.",
+    "If bioluminescent vegetation is present, it may act as an environmental light source.",
+    "Bright white sky should be avoided in true night scenes."
+  ],
+
+  "magic_rules": [
+    "Do not rely only on words such as magical, mystical or enchanted.",
+    "Describe visible evidence of magic.",
+    "Examples include bioluminescent flora, luminous moss, unusual plant geometry, floating light phenomena, enchanted materials or otherworldly formations.",
+    "Do not automatically add dragons, elves, castles or other unrelated fantasy clichés."
+  ],
+
+  "negative_rules": [
+    "Avoid ordinary real-world vegetation when the user explicitly requests otherworldly vegetation.",
+    "Avoid normal daylight when night is requested.",
+    "Avoid a magical foreground with a completely mundane background.",
+    "Avoid random glow effects that have no visible source.",
+    "Avoid adding unrelated fantasy creatures or structures.",
+    "Avoid turning every fantasy scene into generic medieval imagery."
+  ],
+
+  "negative_prompt_strategy": "scene_specific_plus_technical"
+}

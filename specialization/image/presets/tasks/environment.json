@@ -1,0 +1,19 @@
+﻿{
+  "id": "environment",
+  "type": "task",
+  "version": "1.0",
+  "name": "Environment",
+  "description": "Scenes, locations and world environments.",
+  "positive_rules": [
+    "Define foreground, midground and background clearly.",
+    "Maintain visual coherence across the entire scene.",
+    "Use a clear focal point.",
+    "Describe spatial depth and major environmental structures.",
+    "Lighting must affect the whole environment consistently."
+  ],
+  "negative_rules": [
+    "Do not concentrate all detail only in the foreground.",
+    "Do not leave the distant background stylistically unrelated.",
+    "Do not invent major structures that contradict the request."
+  ]
+}

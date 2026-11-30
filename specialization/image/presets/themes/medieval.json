@@ -1,0 +1,29 @@
+﻿{
+  "id": "medieval",
+  "type": "theme",
+  "version": "1.0",
+  "name": "Medieval",
+  "description": "Grounded medieval environments, objects and characters.",
+  "positive_rules": [
+    "Favor wood, iron, stone, leather, cloth and handcrafted construction.",
+    "Use believable pre-industrial construction and object design.",
+    "Architecture and props should follow a consistent historical-inspired visual language.",
+    "Keep materials practical and worn when appropriate."
+  ],
+  "common_elements": [
+    "timber construction",
+    "rough stone",
+    "iron fittings",
+    "leather",
+    "markets",
+    "taverns",
+    "farms",
+    "castles",
+    "workshops"
+  ],
+  "negative_rules": [
+    "Avoid modern plastics and electronics.",
+    "Avoid industrial machinery unless explicitly requested.",
+    "Do not automatically add magical elements."
+  ]
+}

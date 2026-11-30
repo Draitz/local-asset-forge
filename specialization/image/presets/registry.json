@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "tasks": [
+    "environment",
+    "character",
+    "object_item"
+  ],
+  "themes": [
+    "fantasy",
+    "medieval",
+    "scifi",
+    "dark_fantasy"
+  ],
+  "styles": [
+    "stylized",
+    "realism",
+    "pixel_art",
+    "flat",
+    "minimal"
+  ],
+  "fallbacks": {
+    "theme": null,
+    "style": null,
+    "task": null,
+    "model": "z_image_turbo"
+  },
+  "asset_types": [
+    "environment",
+    "character",
+    "object",
+    "inventory_icon",
+    "ui_icon",
+    "illustration",
+    "texture"
+  ]
+}

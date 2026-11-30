@@ -1,0 +1,376 @@
+{
+  "image_background_remove": {
+    "id": "image_background_remove",
+    "name": "Existing BiRefNet Background Removal",
+    "workflow_file": "workflows/api/image_background_remove.json",
+    "comfy_api_format": true,
+    "family": "background_removal",
+    "method": "BiRefNet",
+    "model": "birefnet.safetensors",
+    "defaults": {},
+    "node_map": {
+      "image.reference": ["17", "inputs", "image"],
+      "output.filename_prefix": ["22", "inputs", "filename_prefix"]
+    },
+    "output_roles": {"final": "22"}
+  },
+  "sdxl_lora": {
+    "id": "sdxl_lora",
+    "name": "SDXL + LoRA Generation",
+    "workflow_file": "workflows/image_generate_sdxl_lora_api.json",
+    "comfy_api_format": true,
+    "family": "sdxl_lora",
+    "background_capabilities": {
+      "output_channels": "RGB",
+      "native_alpha_supported": false,
+      "controlled_background_supported": true,
+      "expected_generation_background": "unspecified"
+    },
+
+    "defaults": {
+      "checkpoint": "sd_xl_base_1.0.safetensors",
+
+      "lora_name": "sdxl\\game_icon\\game-icon.safetensors",
+      "strength_model": 0.8,
+      "strength_clip": 0.95,
+
+      "positive_prompt": "icon, single fantasy potion bottle, centered, isolated object, white background",
+      "negative_prompt": "multiple bottles, multiple objects, collage, sheet, grid, text",
+
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 4,
+
+      "seed": 1123334446718393,
+
+      "steps": 30,
+      "cfg": 5.0,
+      "sampler_name": "dpmpp_2m_sde",
+      "scheduler": "karras",
+      "denoise": 1.0,
+
+      "filename_prefix": "AF_SDXL_LORA"
+    },
+
+    "node_map": {
+      "checkpoint.ckpt_name": ["1", "inputs", "ckpt_name"],
+
+      "lora.lora_name": ["9", "inputs", "lora_name"],
+      "lora.strength_model": ["9", "inputs", "strength_model"],
+      "lora.strength_clip": ["9", "inputs", "strength_clip"],
+
+      "prompt.positive": ["3", "inputs", "text"],
+      "prompt.negative": ["4", "inputs", "text"],
+
+      "image.width": ["5", "inputs", "width"],
+      "image.height": ["5", "inputs", "height"],
+      "image.batch_size": ["5", "inputs", "batch_size"],
+
+      "sampler.seed": ["6", "inputs", "seed"],
+      "sampler.steps": ["6", "inputs", "steps"],
+      "sampler.cfg": ["6", "inputs", "cfg"],
+      "sampler.sampler_name": ["6", "inputs", "sampler_name"],
+      "sampler.scheduler": ["6", "inputs", "scheduler"],
+      "sampler.denoise": ["6", "inputs", "denoise"],
+
+      "output.filename_prefix": ["8", "inputs", "filename_prefix"]
+    }
+  },
+  "sdxl_img2img": {
+    "id": "sdxl_img2img",
+    "name": "SDXL + Muapi Game Icon Img2Img",
+    "workflow_file": "workflows/image_refine_sdxl_lora_api.json",
+    "comfy_api_format": true,
+    "family": "sdxl_img2img",
+    "background_capabilities": {
+      "output_channels": "RGB",
+      "native_alpha_supported": false,
+      "controlled_background_supported": true,
+      "expected_generation_background": "unspecified"
+    },
+    "defaults": {},
+    "node_map": {
+      "checkpoint.ckpt_name": [
+        "1",
+        "inputs",
+        "ckpt_name"
+      ],
+      "lora.lora_name": [
+        "9",
+        "inputs",
+        "lora_name"
+      ],
+      "lora.strength_model": [
+        "9",
+        "inputs",
+        "strength_model"
+      ],
+      "lora.strength_clip": [
+        "9",
+        "inputs",
+        "strength_clip"
+      ],
+      "prompt.positive": [
+        "3",
+        "inputs",
+        "text"
+      ],
+      "prompt.negative": [
+        "4",
+        "inputs",
+        "text"
+      ],
+      "image.width": [
+        "11",
+        "inputs",
+        "width"
+      ],
+      "image.height": [
+        "11",
+        "inputs",
+        "height"
+      ],
+      "image.batch_size": [
+        "12",
+        "inputs",
+        "length"
+      ],
+      "sampler.seed": [
+        "6",
+        "inputs",
+        "seed"
+      ],
+      "sampler.steps": [
+        "6",
+        "inputs",
+        "steps"
+      ],
+      "sampler.cfg": [
+        "6",
+        "inputs",
+        "cfg"
+      ],
+      "sampler.sampler_name": [
+        "6",
+        "inputs",
+        "sampler_name"
+      ],
+      "sampler.scheduler": [
+        "6",
+        "inputs",
+        "scheduler"
+      ],
+      "sampler.denoise": [
+        "6",
+        "inputs",
+        "denoise"
+      ],
+      "output.filename_prefix": [
+        "8",
+        "inputs",
+        "filename_prefix"
+      ],
+      "image.reference": [
+        "10",
+        "inputs",
+        "image"
+      ]
+    }
+  },
+  "qwen_image_edit_2511": {
+    "id": "qwen_image_edit_2511",
+    "name": "Qwen Image Edit 2511 (experimental, Lightning off)",
+    "workflow_file": "workflows/api/image_edit_reference.json",
+    "comfy_api_format": true,
+    "family": "qwen_image_edit",
+    "background_capabilities": {
+      "output_channels": "RGB",
+      "native_alpha_supported": false,
+      "controlled_background_supported": true,
+      "expected_generation_background": "unspecified"
+    },
+    "defaults": {},
+    "node_map": {
+      "image.reference": ["41", "inputs", "image"],
+      "prompt.positive": ["170:151", "inputs", "prompt"],
+      "prompt.negative": ["170:149", "inputs", "prompt"],
+      "sampler.seed": ["170:169", "inputs", "seed"],
+      "sampler.steps": ["170:166", "inputs", "value"],
+      "sampler.cfg": ["170:154", "inputs", "value"],
+      "sampler.sampler_name": ["170:169", "inputs", "sampler_name"],
+      "sampler.scheduler": ["170:169", "inputs", "scheduler"],
+      "sampler.denoise": ["170:169", "inputs", "denoise"],
+      "diffusion_model.unet_name": ["170:161", "inputs", "unet_name"],
+      "diffusion_model.weight_dtype": ["170:161", "inputs", "weight_dtype"],
+      "text_encoder.clip_name": ["170:162", "inputs", "clip_name"],
+      "text_encoder.type": ["170:162", "inputs", "type"],
+      "text_encoder.device": ["170:162", "inputs", "device"],
+      "vae.vae_name": ["170:146", "inputs", "vae_name"],
+      "sampling.shift": ["170:145", "inputs", "shift"],
+      "cfg_norm.strength": ["170:152", "inputs", "strength"],
+      "cfg_norm.pre_cfg": ["170:152", "inputs", "pre_cfg"],
+      "lightning.enabled": ["170:168", "inputs", "value"],
+      "reference.positive_method": ["170:148", "inputs", "reference_latents_method"],
+      "reference.negative_method": ["170:147", "inputs", "reference_latents_method"],
+      "output.filename_prefix": ["195", "inputs", "filename_prefix"],
+      "output.format": ["195", "inputs", "format"],
+      "output.bit_depth": ["195", "inputs", "format.bit_depth"],
+      "output.color_space": ["195", "inputs", "format.input_color_space"]
+    }
+  },
+  "qwen_masked_edit_v1": {
+    "id": "qwen_masked_edit_v1",
+    "name": "Qwen masked edit (experimental, exact pixel gate)",
+    "workflow_file": "workflows/api/qwen_masked_edit_v1.json",
+    "comfy_api_format": true,
+    "family": "qwen_masked_edit",
+    "background_capabilities": {
+      "output_channels": "RGB",
+      "native_alpha_supported": false,
+      "controlled_background_supported": true,
+      "expected_generation_background": "unspecified"
+    },
+    "defaults": {},
+    "node_map": {
+      "image.reference": [
+        "41",
+        "inputs",
+        "image"
+      ],
+      "prompt.positive": [
+        "170:151",
+        "inputs",
+        "prompt"
+      ],
+      "prompt.negative": [
+        "170:149",
+        "inputs",
+        "prompt"
+      ],
+      "sampler.seed": [
+        "170:169",
+        "inputs",
+        "seed"
+      ],
+      "sampler.steps": [
+        "170:166",
+        "inputs",
+        "value"
+      ],
+      "sampler.cfg": [
+        "170:154",
+        "inputs",
+        "value"
+      ],
+      "sampler.sampler_name": [
+        "170:169",
+        "inputs",
+        "sampler_name"
+      ],
+      "sampler.scheduler": [
+        "170:169",
+        "inputs",
+        "scheduler"
+      ],
+      "sampler.denoise": [
+        "170:169",
+        "inputs",
+        "denoise"
+      ],
+      "diffusion_model.unet_name": [
+        "170:161",
+        "inputs",
+        "unet_name"
+      ],
+      "diffusion_model.weight_dtype": [
+        "170:161",
+        "inputs",
+        "weight_dtype"
+      ],
+      "text_encoder.clip_name": [
+        "170:162",
+        "inputs",
+        "clip_name"
+      ],
+      "text_encoder.type": [
+        "170:162",
+        "inputs",
+        "type"
+      ],
+      "text_encoder.device": [
+        "170:162",
+        "inputs",
+        "device"
+      ],
+      "vae.vae_name": [
+        "170:146",
+        "inputs",
+        "vae_name"
+      ],
+      "sampling.shift": [
+        "170:145",
+        "inputs",
+        "shift"
+      ],
+      "cfg_norm.strength": [
+        "170:152",
+        "inputs",
+        "strength"
+      ],
+      "cfg_norm.pre_cfg": [
+        "170:152",
+        "inputs",
+        "pre_cfg"
+      ],
+      "lightning.enabled": [
+        "170:168",
+        "inputs",
+        "value"
+      ],
+      "reference.positive_method": [
+        "170:148",
+        "inputs",
+        "reference_latents_method"
+      ],
+      "reference.negative_method": [
+        "170:147",
+        "inputs",
+        "reference_latents_method"
+      ],
+      "output.filename_prefix": [
+        "195",
+        "inputs",
+        "filename_prefix"
+      ],
+      "output.format": [
+        "195",
+        "inputs",
+        "format"
+      ],
+      "output.bit_depth": [
+        "195",
+        "inputs",
+        "format.bit_depth"
+      ],
+      "output.color_space": [
+        "195",
+        "inputs",
+        "format.input_color_space"
+      ],
+      "image.mask": [
+        "201",
+        "inputs",
+        "image"
+      ],
+      "output.raw_filename_prefix": [
+        "203",
+        "inputs",
+        "filename_prefix"
+      ]
+    },
+    "output_roles": {
+      "final": "195",
+      "raw": "203"
+    }
+  }
+}

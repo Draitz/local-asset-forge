@@ -1,0 +1,29 @@
+﻿{
+  "id": "pixel_art",
+  "type": "style",
+  "version": "1.0",
+  "name": "Pixel Art",
+  "description": "True pixel-art visual language with deliberate pixel structure.",
+  "positive_rules": [
+    "Use deliberate pixel clusters.",
+    "Maintain crisp pixel edges.",
+    "Use a limited and cohesive color palette.",
+    "Keep silhouettes readable at small scale.",
+    "Use controlled shading rather than smooth photographic gradients."
+  ],
+  "color": {
+    "saturation": "style dependent",
+    "contrast": "clear",
+    "palette": "limited"
+  },
+  "detail": {
+    "micro_detail": "pixel controlled",
+    "shape_readability": "very high"
+  },
+  "negative_rules": [
+    "Avoid smooth anti-aliased edges.",
+    "Avoid photographic texture.",
+    "Avoid painterly brushwork.",
+    "Avoid fake pixel filters applied to otherwise realistic imagery."
+  ]
+}

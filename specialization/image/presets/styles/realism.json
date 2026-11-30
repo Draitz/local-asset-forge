@@ -1,0 +1,29 @@
+﻿{
+  "id": "realism",
+  "type": "style",
+  "version": "1.0",
+  "name": "Realism / Photography",
+  "description": "Realistic photographic or physically believable rendering.",
+  "positive_rules": [
+    "Use physically believable materials.",
+    "Use plausible lighting and shadows.",
+    "Preserve realistic anatomy and proportions.",
+    "Use natural surface variation.",
+    "Avoid excessive artificial beauty retouching unless requested."
+  ],
+  "color": {
+    "saturation": "natural",
+    "contrast": "physically plausible",
+    "palette": "scene dependent"
+  },
+  "detail": {
+    "micro_detail": "high where appropriate",
+    "material_fidelity": "high"
+  },
+  "negative_rules": [
+    "Avoid plastic-looking skin.",
+    "Avoid painterly rendering unless requested.",
+    "Avoid exaggerated stylized proportions.",
+    "Avoid unrealistic material reflections."
+  ]
+}
